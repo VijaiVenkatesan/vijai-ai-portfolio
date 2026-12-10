@@ -4,7 +4,7 @@ export const portfolioConfig = {
   // ==========================================
   hero: {
     title: "Building Production-Grade AI Systems That Scale Across Enterprises",
-    subtitle: "AI/ML Engineer with nearly 7 years of experience delivering production-grade AI solutions across Voice AI, Agentic AI, Generative AI, and Intelligent Document Processing (IDP). Currently leading the Heart & Paw Voice AI Agent initiative at Datamatics for a 30-clinic US veterinary chain handling ~360,000 calls/year.",
+    subtitle: "Senior AI Engineer with 7+ years of total experience (5+ in AI/ML) shipping production AI across Voice AI, Agentic AI, Generative AI, and Intelligent Document Processing. Currently leading Penny, the Heart & Paw AI voice assistant built on LiveKit and Genesys Cloud CX for a 30-clinic US veterinary chain (~360,000 calls/year) — now live in production.",
     avatarUrl: "/vijai_profile.png",
     githubAvatarUrl: "/vijai_profile.png",
   },
@@ -14,9 +14,9 @@ export const portfolioConfig = {
   // ==========================================
   about: {
     paragraphs: [
-      "As a Senior AI Engineer with nearly 7 years of experience in the Applied AI and Machine Learning domain, I specialize in designing, deploying, and scaling enterprise-grade artificial intelligence systems across Voice AI, Agentic AI, Generative AI, and Intelligent Document Processing (IDP). My expertise bridges the gap between state-of-the-art research and mission-critical production engineering.",
-      "Currently, I am leading the Heart and Paw Voice AI Agent initiative at Datamatics — an enterprise CX Agent Studio (Dialogflow CX) IVR system powered by gemini-3.1-flash-live (frontend NLU) and Vertex AI gemini-3.5-flash (backend webhook LLM) for a 30-clinic US veterinary chain handling ~360,000 inbound calls/year, currently in UAT phase. Previously, I owned end-to-end production delivery of the Ingram Micro and BelleTire invoice automation systems (achieving 90% and 93.4% extraction accuracy with 10–11s latency), followed by a structured knowledge transition to the TruCap team.",
-      "Proficient in building multi-agent pipelines (LangGraph, CrewAI, AutoGen, Model Context Protocol - MCP) and LLM-powered workflows with both frontier models (Gemini, Claude, GPT) and open-source models (Llama, Mistral, Qwen). My approach combines strong AI/ML fundamentals with rigorous software architecture, high SLA adherence, minimal latency, and resilient cloud infrastructure across Google Cloud Platform (GCP) and Microsoft Azure."
+      "As a Senior AI Engineer with 7+ years of total experience (5+ years in AI and ML), I specialize in shipping production-grade AI systems for enterprise clients across Voice AI, Agentic AI, Generative AI, and Intelligent Document Processing (IDP). My focus is bridging cutting-edge models with resilient, low-latency production engineering.",
+      "Currently, I lead the end-to-end design and development of Penny, the AI Voice Assistant for Heart and Paw — a 30-clinic US veterinary chain handling ~360,000 inbound calls/year. Built on LiveKit Agents and Genesys Cloud CX (with Deepgram Nova-3 STT, GPT-4.1 mini LLM, Cartesia Sonic 3 TTS, and LiveKit turn detection) integrated with Vetspire EHR, Penny is now live in production at its first clinic location with phased rollout underway.",
+      "Previously, I owned end-to-end production delivery of Ingram Micro and BelleTire invoice automation (90% and 93.4% extraction accuracy at 10–11s/page), followed by a structured knowledge transition to the TruCap team. I also build multi-agent systems with LangGraph, CrewAI, AutoGen, and MCP across frontier and open-source models, and am seeking a remote senior role in Agentic AI and Voice AI."
     ]
   },
 
@@ -25,23 +25,24 @@ export const portfolioConfig = {
   // ==========================================
   skills: [
     {
-      categoryName: "Voice AI & Conversational Engineering",
+      categoryName: "Voice AI & Telephony Engineering",
       iconName: "Mic",
       items: [
-        "CX Agent Studio (Dialogflow CX)",
-        "gemini-3.1-flash-live",
-        "Vertex AI gemini-3.5-flash",
-        "Achernar Chirp3-HD TTS",
-        "RingCentral Telephony IVR",
-        "Deepgram (STT)",
-        "ElevenLabs (TTS)",
+        "LiveKit Agents",
+        "Genesys Cloud CX",
+        "Deepgram Nova-3 (STT)",
+        "Cartesia Sonic 3 (TTS)",
+        "LiveKit Turn Detection",
+        "ElevenLabs",
+        "VAPI",
         "Retell AI",
-        "LiveKit",
-        "14 CX Tool Callbacks"
+        "Dialogflow CX",
+        "Gemini Live",
+        "Telephony Integration"
       ]
     },
     {
-      categoryName: "Agentic AI & Multi-Agent Frameworks",
+      categoryName: "Agentic AI & Multi-Agent Systems",
       iconName: "Bot",
       items: [
         "LangGraph",
@@ -49,78 +50,77 @@ export const portfolioConfig = {
         "AutoGen",
         "OpenAI Agents SDK",
         "Model Context Protocol (MCP)",
-        "Agentic RAG",
-        "Context Engineering",
-        "Prompt Engineering",
         "LangChain",
-        "Semantic Routing"
+        "Agentic RAG",
+        "Prompt Engineering",
+        "Context Engineering"
       ]
     },
     {
-      categoryName: "Frontier & Open Source LLMs",
+      categoryName: "Frontier & Open Source Models",
       iconName: "Brain",
       items: [
-        "Gemini (3.1-flash-live, 3.5-flash)",
+        "GPT-4.1 mini",
+        "GPT-4o / GPT-4",
+        "Google Gemini",
         "Anthropic Claude",
-        "OpenAI GPT-4o / GPT-4",
         "Llama 3.x",
         "Mistral",
         "Qwen",
         "Kimi",
         "DeepSeek",
-        "Groq Cloud API",
-        "Ollama (Local Inference)",
-        "Hugging Face Hub"
+        "Hugging Face Hub",
+        "Ollama",
+        "Groq"
       ]
     },
     {
-      categoryName: "Machine Learning, NLP & Document AI",
+      categoryName: "GenAI, NLP & Data Science",
       iconName: "Database",
       items: [
-        "Intelligent Document Processing (IDP)",
-        "Transformer Models",
-        "BERT",
+        "LLMs & RAG",
+        "Transformers & BERT",
         "Named Entity Recognition (NER)",
-        "SpaCy & med7",
-        "TensorFlow & Keras",
-        "Scikit-Learn",
-        "Pandas & NumPy",
+        "Intelligent Document Processing",
         "Elasticsearch & Kibana",
-        "OCR Pipelines (Tesseract, Groq Vision)"
+        "Pandas & NumPy",
+        "Scikit-Learn",
+        "TensorFlow & Keras",
+        "SQL & MySQL",
+        "R",
+        "Power BI & Tableau"
       ]
     },
     {
       categoryName: "Backend, Cloud & Microservices",
       iconName: "Server",
       items: [
-        "Python (3.9 - 3.11)",
-        "Python Flask (Gunicorn)",
+        "Python",
+        "Flask",
         "FastAPI",
-        "Django REST API",
+        "Django REST",
         "GCP Cloud Run",
         "Cloud Firestore",
         "Cloud Scheduler",
         "GCP Secret Manager",
-        "Cloud Logging & VPC",
-        "Azure Virtual Machines",
-        "AWS DevOps & Docker",
-        "Vetspire GraphQL & REST APIs"
+        "Artifact Registry & VPC",
+        "AWS & Azure",
+        "Vetspire GraphQL & REST"
       ]
     },
     {
-      categoryName: "Visualization, IDEs & Developer Tools",
+      categoryName: "IDEs & Developer Tools",
       iconName: "Component",
       items: [
-        "Power BI",
-        "Tableau",
-        "React.js & Vite",
-        "Framer Motion",
-        "Streamlit",
-        "Cursor & VS Code",
-        "PyCharm & Jupyter",
-        "Git & GitHub",
+        "Cursor",
+        "Windsurf",
+        "VS Code",
+        "PyCharm",
+        "Jupyter & Google Colab",
+        "GitHub",
         "Postman",
-        "WinSCP & FileZilla"
+        "React.js & Vite",
+        "Streamlit"
       ]
     }
   ],
@@ -131,29 +131,29 @@ export const portfolioConfig = {
   experience: [
     {
       role: "Senior AI Engineer",
-      company: "Datamatics (TruAI Division)",
+      company: "Datamatics (AI COE)",
       location: "Pondicherry",
       duration: "04/2022 - Present",
       bullets: [
-        "Current Project — Heart and Paw Voice AI Agent (UAT Phase): Leading end-to-end design and development of an AI-powered Voice Agent for Heart and Paw, a 30-clinic US veterinary chain, handling ~360,000 inbound calls/year across appointment scheduling, caller identification, pet verification, new client/pet registration, and clinic FAQs. Successfully progressed to UAT phase ahead of production deployment.",
-        "Conversational & Webhook LLM Architecture: Architected IVR system using CX Agent Studio (Dialogflow CX) with gemini-3.1-flash-live as frontend conversational model, and Vertex AI gemini-3.5-flash as backend webhook LLM for structured spoken date and slot resolution. Engineered 0ms local fast-path parsers with Vertex AI gemini-3.5-flash fallback guarded by a 3.0s ThreadPoolExecutor timeout.",
-        "GCP Cloud Run Microservices: Built and deployed Python Flask webhook microservice on GCP Cloud Run (hnp-voice-webhook-pod02, 2 vCPU/2 GiB, Gunicorn) handling 14 CX Tool Callbacks with Vetspire GraphQL & REST API integration, RingCentral telephony, and Achernar Chirp3-HD TTS.",
-        "Infrastructure & Resiliency: Managed GCP infrastructure (IAM, Secret Manager, Cloud Logging, VPC networking), Cloud Scheduler for daily 32-clinic data sync, and Cloud Firestore (clinics_pod02) for high-speed DNIS-to-clinic caching.",
-        "Previous Key Projects — Ingram Micro & BelleTire TruAI Automation: Led end-to-end production ownership of Ingram Micro (90% extraction accuracy) and BelleTire (93.4% accuracy) invoice automation with average processing latency of 10–11 seconds per page end-to-end.",
-        "Production Operations & Knowledge Transition: Successfully completed structured knowledge transition of both projects to the TruCap team, ensuring continuous operations. Independently managed live production pipelines ensuring strict SLA adherence.",
-        "Other Notable Enterprise Deliveries: NER (ADB), Image Classification (UHG & Star Health), Receipt Extraction, Photo Matching, Resume Data Extraction, Trepp Field Extraction, Web Scraper (Fiercepharma), TruAI GPT R&D, Trepp Newsfeed, Resume AI, Azure OpenAI GPT-4 Integration (XPO Project), TruAI Voltas, IDFC First Bank, CCH-ARM, MCC."
+        "Penny — AI Voice Assistant for Heart & Paw (Live in Production): Leading end-to-end design and development of Penny for a 30-clinic US veterinary chain (~360,000 inbound calls/year). Live in production at the first clinic location handling real customer calls with no major issues raised in week one; phased rollout to additional clinics underway.",
+        "End-to-End Autonomous Call Handling: Automatic caller ID by phone number, personalized greetings, new customer & pet registration, real-time availability checks, wellness & sick-care booking, rescheduling, cancellation, retrieval of customer/pet/appointment details, and general clinic info (services, hours, location).",
+        "Natural Conversation & Smart Routing: Engineered human-like conversation with contextual understanding, empathy, natural interruption handling, business-hours & after-hours call handling, and intelligent routing to the front-desk team when human intervention is needed.",
+        "LiveKit + Genesys Cloud CX Architecture: Integrated with Genesys Cloud CX and Vetspire; re-platformed from a Google stack (Dialogflow CX and Gemini Live) to LiveKit, with Deepgram Nova-3 (STT), GPT-4.1 mini (LLM), Cartesia Sonic 3 (TTS), and LiveKit turn detection. Evaluated VAPI and ElevenLabs; originally built backend on GCP (Cloud Run webhook, Secret Manager, VPC networking).",
+        "Ingram Micro & BelleTire Invoice Automation (AI COE): Led end-to-end production ownership, achieving 90% extraction accuracy (Ingram Micro) and 93.4% (BelleTire) with 10–11s average end-to-end latency per page. Managed multiple live pipelines to SLA via Django REST APIs on Azure & GCP VMs.",
+        "Full AI/ML Lifecycle & Knowledge Transition: Drove data ingestion, preprocessing, evaluation, prompt engineering, deployment, monitoring, and continuous improvement; completed structured knowledge transition of both projects to the TruCap team.",
+        "Other Enterprise Deliveries: NER (ADB), Image Classification (UHG & Star Health), Receipt Extraction, Photo Matching, Resume Data Extraction, Trepp Field Extraction, Web Scraper (Fiercepharma), TruAI GPT R&D, Trepp Newsfeed, Resume AI, Azure OpenAI GPT-4 Integration (XPO), TruAI Voltas, IDFC First Bank, CCH-ARM, MCC."
       ],
       tech: [
+        "LiveKit",
+        "Genesys Cloud CX",
+        "Deepgram Nova-3",
+        "GPT-4.1 mini",
+        "Cartesia Sonic 3",
+        "LiveKit Turn Detector",
         "Dialogflow CX",
-        "gemini-3.1-flash-live",
-        "Vertex AI gemini-3.5-flash",
-        "Python Flask",
+        "Gemini Live",
         "GCP Cloud Run",
-        "Cloud Firestore",
-        "Cloud Scheduler",
-        "Vetspire GraphQL",
-        "RingCentral",
-        "Chirp3-HD TTS",
+        "Vetspire GraphQL & REST",
         "Django REST",
         "Azure & GCP VMs"
       ]
@@ -164,42 +164,30 @@ export const portfolioConfig = {
       location: "Hyderabad",
       duration: "10/2021 - 04/2022",
       bullets: [
-        "Recommendation Engine for Career Transition: Developed and deployed a machine learning-based recommendation engine using collaborative and content-based filtering for career transitions, achieving 85% accuracy.",
-        "NER on Medical Journals: Optimized domain-specific Named Entity Recognition (NER) processes from medical journals and clinical reports, significantly accelerating research extraction time."
+        "Built and deployed a career-transition recommendation engine using collaborative and content-based filtering, reaching 85% accuracy.",
+        "Optimized entity extraction from medical journals using NLP and domain-specific models (med7, SpaCy, Tika, Pdfminer)."
       ],
-      tech: ["Python", "Scikit-Learn", "TensorFlow", "NLP (med7, SpaCy)", "Tika", "Pdfminer", "Pandas", "Streamlit"]
+      tech: ["Python", "Scikit-Learn", "TensorFlow", "Streamlit", "NLP (med7, SpaCy)", "Tika", "Pdfminer"]
     },
     {
       role: "Associate (Medical Summarizer)",
-      company: "Aosta Software Technologies India Pvt Ltd",
+      company: "Aosta Software Technologies",
       location: "Chennai",
       duration: "06/2021 - 08/2021",
       bullets: [
-        "Summarized complex medical records for legal experts using AI/ML and NLP techniques, ensuring analytical clarity, contextual relevance, and legal accuracy.",
-        "Leveraged Cognitive Science principles to improve accuracy; applied Python and SQL to organize and streamline medical records."
+        "Summarized complex medical records for legal experts using AI, ML, and NLP, with a focus on accuracy and contextual relevance."
       ],
-      tech: ["Python", "SQL", "Cognitive Science", "NLP Context Analysis"]
+      tech: ["Python", "SQL", "AI/ML", "NLP"]
     },
     {
       role: "Medical Record Analyst",
-      company: "Rapid Care Transcription Pvt Ltd",
+      company: "Rapid Care Transcription",
       location: "Pondicherry",
       duration: "04/2018 - 05/2021",
       bullets: [
-        "Supported US healthcare providers and legal investigations through detailed medical record analysis, trend identification, and data visualization.",
-        "Analyzed comprehensive medical records for accuracy and completeness, ensuring compliance with strict regulatory standards; enhanced reporting quality using SQL and visualization tools."
+        "Analyzed medical records for US healthcare providers and legal investigations, improving reporting quality with SQL and visualization tools."
       ],
-      tech: ["SQL", "Data Visualization", "Healthcare Analytics", "Regulatory Compliance"]
-    },
-    {
-      role: "Project Intern",
-      company: "CSIR-Central Leather Research Institute",
-      location: "Chennai",
-      duration: "12/2016 - 06/2017",
-      bullets: [
-        "Researched antimicrobial activity of secondary metabolites from soil actinomycetes, contributing to pharmaceutical research advancements."
-      ],
-      tech: ["Biotechnology", "Microbial Metabolites", "Pharmaceutical Research"]
+      tech: ["SQL", "Data Visualization", "Healthcare Analytics"]
     }
   ],
 
@@ -207,40 +195,37 @@ export const portfolioConfig = {
   // CERTIFICATIONS & AWARDS & EDUCATION
   // ==========================================
   certifications: [
-    "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents (Udemy | Instructor: Ligency, Ed Donner)",
-    "AI Engineer Agentic Track: The Complete Agent & MCP Course (Udemy | Instructor: Ligency, Ed Donner)",
-    "MCP Masterclass: Complete Guide to MCP in Python [2025] (Udemy)",
+    "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents (Udemy)",
+    "AI Engineer Agentic Track: The Complete Agent and MCP Course (Udemy)",
+    "MCP Masterclass: Complete Guide to MCP in Python (Udemy)",
     "Data Science Certification Programme (Panasonic CareerEx & 360DigiTMG)",
-    "Data Science Using Python and R Programming (360DigiTMG)",
     "Machine Learning with Python (IBM & 360DigiTMG)",
-    "Introduction to Data Science, Python, Data Analysis, ML with R, SQL & Relational Databases, Deep Learning Fundamentals (IBM)",
+    "IBM Data Science and Deep Learning Fundamentals Series",
     "Google Analytics for Beginners (Google Analytics Academy)",
     "Cloud Learning: AWS DevOps, Azure DevOps, Docker (Datamatics Internal L&D)"
   ],
   awards: [
-    "L&D Trainer Felicitation — Certificate of Appreciation (Datamatics, May 2025)",
-    "Spot Individual Award Winner (Datamatics, Jul 2024)",
-    "L&D Trainer Felicitation — Certificate of Appreciation (Datamatics, May 2024)",
-    "Spot Individual Award Winner (Datamatics, Jun 2023)"
+    "L&D Trainer Felicitation, Certificate of Appreciation — Datamatics (2024 & 2025)",
+    "Spot Individual Award — Datamatics (2023 & 2024)"
   ],
   education: [
     {
       degree: "B.Tech in Biotechnology",
       institution: "Shri Andal Alagar College of Engineering, Anna University",
-      period: "08/2013 - 05/2017",
-      grade: "GPA: 72.9%"
+      period: "2017",
+      grade: null
     },
     {
       degree: "Higher Secondary Certificate (HSC)",
       institution: "Mutharaiyar HR Sec School, Pondicherry",
-      period: "06/2012 - 03/2013",
-      grade: "GPA: 64.08%"
+      period: "2013",
+      grade: null
     },
     {
       degree: "Secondary School Leaving Certificate (SSLC)",
       institution: "Indira Gandhi Govt HR Sec School, Pondicherry",
-      period: "06/2010 - 03/2011",
-      grade: "GPA: 79%"
+      period: "2011",
+      grade: null
     }
   ],
 
@@ -255,7 +240,7 @@ export const portfolioConfig = {
     githubUrl: "https://github.com/VijaiVenkatesan",
     linkedinUrl: "https://www.linkedin.com/in/vijai-v-2b89841a3/",
     portfolioLiveUrl: "https://vijai-ai-portfolio.vercel.app",
-    footerMessage: "Interested in discussing Voice AI IVR systems, multi-agent LLM architectures, or enterprise automation pipelines? I am always open to exploring cutting-edge opportunities."
+    footerMessage: "Seeking a remote senior role in Agentic AI and Voice AI. Open to discussing LiveKit voice agents, multi-agent LLM architectures, or enterprise AI systems."
   },
 
   // ==========================================
@@ -264,89 +249,76 @@ export const portfolioConfig = {
   projects: [
     {
       id: "heart-and-paw",
-      title: "Heart & Paw Voice AI Agent - Enterprise Clinic IVR System",
-      problem: "A 30-clinic US veterinary chain handles ~360,000 calls/year, straining front-desk staff with repetitive scheduling, verification, and FAQ triage.",
-      abstract: "Production Voice AI IVR system engineered with CX Agent Studio (Dialogflow CX), gemini-3.1-flash-live frontend NLU, and Vertex AI gemini-3.5-flash webhook LLM, integrated with Vetspire GraphQL/REST APIs to autonomously handle appointment scheduling, caller identification, pet verification, and clinic FAQs.",
-      status: "Enterprise Production (UAT Phase) • ~360K Calls/Yr",
+      title: "Penny — Heart & Paw AI Voice Assistant",
+      problem: "A 30-clinic US veterinary chain handles ~360,000 inbound calls/year, straining front-desk teams with appointment booking, rescheduling, cancellations, and routine clinic inquiries.",
+      abstract: "Production AI voice assistant built on LiveKit Agents and Genesys Cloud CX, powered by Deepgram Nova-3 (STT), GPT-4.1 mini (LLM), Cartesia Sonic 3 (TTS), and LiveKit turn detection, integrated with Vetspire EHR. Live in production at its first clinic location.",
+      status: "Live in Production (Clinic 1) • ~360K Calls/Yr",
       stack: [
-        "CX Agent Studio (Dialogflow CX)",
-        "gemini-3.1-flash-live",
-        "Vertex AI gemini-3.5-flash",
-        "Python Flask (Cloud Run)",
-        "Cloud Firestore",
-        "Cloud Scheduler",
+        "LiveKit Agents",
+        "Genesys Cloud CX",
+        "Deepgram Nova-3",
+        "GPT-4.1 mini",
+        "Cartesia Sonic 3",
+        "LiveKit Turn Detection",
         "Vetspire GraphQL & REST",
-        "RingCentral",
-        "Achernar Chirp3-HD TTS"
+        "Dialogflow CX & Gemini Live (v1)",
+        "GCP Cloud Run"
       ],
       github: null,
       live: null,
-      readme: `> **Production Enterprise Voice AI Agent for Heart and Paw, a 30-clinic US veterinary chain.**
-> Handles **~360,000 inbound calls/year** across appointment booking, caller identification, pet verification, new client/pet registration, and clinic FAQs. Currently in **UAT Phase** ahead of full production rollout.
+      readme: `> **Production AI Voice Assistant ("Penny") for Heart and Paw, a 30-clinic US veterinary chain.**
+> Designed for **~360,000 inbound calls/year** and **now live in production** at its first clinic location with zero major issues in week one; phased rollout to additional clinics is underway.
 
-## 🎙️ Voice Architecture Overview
+## 🎙️ Production Voice Architecture
 \`\`\`text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                    HEART & PAW VOICE AI IVR ARCHITECTURE                     │
+│                  PENNY — HEART & PAW VOICE AI ARCHITECTURE                   │
 │                                                                              │
-│    RINGCENTRAL TELEPHONY                GOOGLE CLOUD CX AGENT STUDIO         │
+│    GENESYS CLOUD CX                     LIVEKIT VOICE AGENT PIPELINE         │
 │  ┌────────────────────────┐           ┌──────────────────────────────────┐   │
-│  │ Inbound Caller (~360K) │ ────────► │ Dialogflow CX                    │   │
-│  │ (30 US Clinic DNIS)    │           │ • Frontend NLU:                  │   │
-│  └────────────────────────┘           │   gemini-3.1-flash-live          │   │
-│               │                       │ • Achernar Chirp3-HD TTS         │   │
-│               │                       └────────────────┬─────────────────┘   │
-│               │                                        │ 14 CX Tool Callbacks│
-│               ▼                                        ▼                     │
-│    GCP CLOUD FIRESTORE                GCP CLOUD RUN WEBHOOK MICROSERVICE     │
-│  ┌────────────────────────┐           ┌──────────────────────────────────┐   │
-│  │ clinics_pod02 Cache    │ ◄───────► │ hnp-voice-webhook-pod02          │   │
-│  │ DNIS-to-Clinic Mapping │           │ (Python 3.11, Flask, Gunicorn)   │   │
+│  │ Inbound Caller (~360K) │ ────────► │ LiveKit Agents + Turn Detection  │   │
+│  │ • Caller ID Lookup     │           │ • STT: Deepgram Nova-3           │   │
+│  │ • Business/After-Hours │           │ • LLM: GPT-4.1 mini              │   │
+│  │ • Front-Desk Escalation│           │ • TTS: Cartesia Sonic 3          │   │
 │  └────────────────────────┘           └────────────────┬─────────────────┘   │
-│               ▲                                        │                     │
-│               │ Daily Sync                             ▼                     │
-│  ┌────────────────────────┐           ┌──────────────────────────────────┐   │
-│  │ Cloud Scheduler        │           │ Hybrid Date & Slot Resolution    │   │
-│  │ (32 Clinics automated) │           │ • 0ms Local Fast-Path Parsers    │   │
-│  └────────────────────────┘           │ • Fallback: Vertex AI            │   │
-│                                       │   gemini-3.5-flash (3s guard)    │   │
-│                                       └────────────────┬─────────────────┘   │
-│                                                        │                     │
+│                                                        │ Tool Calls          │
 │                                                        ▼                     │
 │                                       ┌──────────────────────────────────┐   │
-│                                       │ VETSPIRE EHR BACKEND             │   │
-│                                       │ • GraphQL API (Slot Discovery)   │   │
-│                                       │ • REST API (Booking & Profiles)  │   │
+│                                       │ VETSPIRE EHR INTEGRATION         │   │
+│                                       │ • Real-Time Slot Discovery       │   │
+│                                       │ • Wellness & Sick-Care Booking   │   │
+│                                       │ • Reschedule / Cancel / Lookup   │   │
+│                                       │ • New Client & Pet Registration  │   │
 │                                       └──────────────────────────────────┘   │
+│                                                                              │
+│  Earlier Stack (v1): Dialogflow CX, Gemini Live, GCP Cloud Run, Secret Mgr  │
 └──────────────────────────────────────────────────────────────────────────────┘
 \`\`\`
 
 ### ⚡ Key Capabilities & Engineering Highlights
-*   **Conversational NLU**: Powered by Google's \`gemini-3.1-flash-live\` directly inside CX Agent Studio for fluid human-like speech recognition and natural turn-taking.
-*   **Structured Resolution Webhook**: Deployed on GCP Cloud Run (\`hnp-voice-webhook-pod02\`, 2 vCPU/2 GiB) handling 14 CX Tool Callbacks with deterministic zero-hallucination execution.
-*   **Hybrid Date & Slot Engine**: High-frequency spoken date parsing runs on a **0ms local fast-path engine**, with automatic fallback to **Vertex AI \`gemini-3.5-flash\`** bounded by a strict **3.0s ThreadPoolExecutor timeout guard**.
-*   **Telephony & EHR Integration**: RingCentral SIP/IVR integration paired with live Vetspire GraphQL queries for real-time doctor availability and REST mutations for booking appointments.
-*   **Multi-Clinic Caching**: Daily Cloud Scheduler synchronizes 32 clinic schedules into Cloud Firestore (\`clinics_pod02\`) for sub-10ms DNIS-to-clinic lookups.
-*   **Lifelike Audio**: Achernar Chirp3-HD TTS delivers realistic, warm veterinary reception vocalizations.`
+*   **End-to-End Call Automation**: Automatic caller identification by phone number, personalized greetings, new customer and pet registration, real-time availability checks, wellness & sick-care booking, rescheduling, cancellation, retrieval of active appointment details, and general clinic FAQs (services, hours, location).
+*   **Natural, Empathetic Conversation**: Contextual understanding and empathy, natural interruption handling via LiveKit turn detection, business-hours vs. after-hours handling, and intelligent routing to the front-desk team when human assistance is required.
+*   **Architecture Evolution & Platform Evaluation**: Re-platformed from a Google stack (Dialogflow CX, Gemini Live, GCP Cloud Run webhook, Secret Manager, VPC networking) to **LiveKit + Genesys Cloud CX** with Deepgram Nova-3, GPT-4.1 mini, and Cartesia Sonic 3 after evaluating VAPI and ElevenLabs.
+*   **Production Rollout**: Successfully deployed to production at the first clinic location, handling live customer calls smoothly as phased rollout expands across all 30 clinics.`
     },
     {
       id: "medisure",
-      title: "MediSure AI - Enterprise Medical Intelligence Platform",
+      title: "MediSure AI (formerly ClaimIQ) - Healthcare AI Platform",
       problem: "Insurance claims processing and medical underwriting are hampered by manual, error-prone document reviews.",
-      abstract: "A comprehensive 100% open-source multi-agent AI ecosystem for automated underwriting, fraud detection, and ICD-10 coding.",
-      status: "Open Source Platform • Production Architecture",
-      stack: ["Python 3.11", "LangGraph", "Llama-3.3-70b", "Llama-4-Vision", "FastAPI", "ChromaDB", "React"],
+      abstract: "Enterprise healthcare AI platform for insurance claims processing, built on a 5-agent LangGraph pipeline with JWT authentication and OCR review; deployed on Render and Cloudflare Pages.",
+      status: "Live Application • 5-Agent LangGraph",
+      stack: ["Python 3.11", "LangGraph", "Llama-3.3-70b", "Llama-4-Vision", "FastAPI", "ChromaDB", "JWT Auth", "React"],
       github: "https://github.com/VijaiVenkatesan/medisure-ai-platform",
       live: "https://medisure-ai-platform.pages.dev/",
-      readme: `> Enterprise-grade multi-agent AI platform for insurance claims, medical document intelligence, clinical decision support, and medical underwriting. India-first. 100% open-source. Free to deploy.
+      readme: `> Enterprise healthcare AI platform for insurance claims processing, medical document intelligence, clinical decision support, and medical underwriting. Built on a **5-agent LangGraph pipeline** with **JWT authentication** and **OCR review**; deployed on **Render** and **Cloudflare Pages**.
 
 ## Platform Architecture
 \`\`\`text
 ┌──────────────────────────────────────────────────────────────────────────┐
 │                        MEDISURE AI PLATFORM v2.0                         │
 │                                                                           │
-│  NETLIFY (React + Vite)    RENDER.COM (FastAPI + Python 3.11)            │
-│  medisure-vj-ai.netlify.app ─►  medisure-api-vyx1.onrender.com           │
+│  CLOUDFLARE PAGES (React)  RENDER.COM (FastAPI + Python 3.11 + JWT)      │
+│  medisure-ai-platform      ─►  medisure-api-vyx1.onrender.com            │
 │     │                      ┌────┴────────────────────────────────────┐    │
 │     │                      │           GROQ AI CLOUD                 │    │
 │     │                      │  llama-3.3-70b-versatile  (reasoning)   │    │
@@ -359,7 +331,7 @@ export const portfolioConfig = {
 └──────────────────────────────────────────────────────────────────────────┘
 \`\`\`
 
-### Phase 1 — Insurance Claims Processing
+### Phase 1 — 5-Agent Insurance Claims Pipeline
 \`\`\`text
  UPLOAD PDF/IMAGE
       │
@@ -400,9 +372,9 @@ export const portfolioConfig = {
       id: "competitor",
       title: "Real-Time Competitor Intelligence AI",
       problem: "Curating exhaustive market and competitor intelligence demands navigating highly fragmented data streams.",
-      abstract: "Autonomous market research powered by 9 real-time free data sources + AI synthesis. Synthesizes 8 analytical tabs under 30 seconds.",
+      abstract: "Open-source, real-time competitor intelligence tool built with Streamlit, LangChain, and Groq, synthesizing 9 live data sources in under 30 seconds.",
       status: "Live Application • 9 Real-Time Data Sources",
-      stack: ["Python", "Streamlit", "Groq API", "Langchain", "yfinance", "ThreadPoolExecutor"],
+      stack: ["Python", "Streamlit", "Groq API", "LangChain", "yfinance", "ThreadPoolExecutor"],
       github: "https://github.com/VijaiVenkatesan/real-time-competitor-intelligence-ai",
       live: "https://real-time-competitor-intelligence-ai.streamlit.app",
       readme: `> Autonomous market research powered by **9 real-time free data sources** + AI synthesis. 
