@@ -103,20 +103,7 @@ const Projects = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            style={{
-              position: 'fixed',
-              top: 0,
-              left: 0,
-              width: '100vw',
-              height: '100vh',
-              background: 'rgba(5, 5, 7, 0.95)',
-              backdropFilter: 'blur(10px)',
-              zIndex: 2000,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: '2rem'
-            }}
+            className="modal-backdrop"
             onClick={() => setSelectedProject(null)}
           >
             <motion.div
@@ -160,7 +147,7 @@ const Projects = () => {
                 <X size={24} />
               </button>
 
-              <h2 style={{ fontSize: '2.5rem', color: 'var(--accent-cyan)', marginBottom: '1.5rem', paddingRight: '40px' }}>
+              <h2 style={{ fontSize: 'clamp(1.35rem, 3vw, 2.25rem)', color: 'var(--accent-cyan)', marginBottom: '1.5rem', paddingRight: '40px' }}>
                 {selectedProject.title}
               </h2>
               

@@ -7,8 +7,8 @@ import { portfolioConfig } from '../data/portfolioConfig';
 const Hero = () => {
   return (
     <section className="section-container hero-section">
-      <div style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', gap: '4rem', flexWrap: 'wrap-reverse', width: '100%' }}>
-        <div style={{ flex: '1 1 500px', maxWidth: '800px' }}>
+      <div className="hero-layout">
+        <div className="hero-copy">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -24,13 +24,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="section-title gradient-text" 
-            style={{ 
-              textAlign: 'left', 
-              margin: '0 0 1.5rem', 
-              fontSize: '3.5rem',
-              maxWidth: '600px'
-            }}
+            className="section-title gradient-text hero-title"
           >
             {portfolioConfig.hero.title.split(' AI ').map((part, i) => (
               <React.Fragment key={i}>
@@ -43,12 +37,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            style={{ 
-              color: 'var(--text-muted)', 
-              fontSize: '1.15rem', 
-              marginBottom: '2.5rem', 
-              maxWidth: '550px' 
-            }}
+            className="hero-subtitle"
           >
             {portfolioConfig.hero.subtitle}
           </motion.p>
@@ -88,22 +77,12 @@ const Hero = () => {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          style={{ flexShrink: 0, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '3rem', alignItems: 'center' }}
           className="hero-graphics"
         >
           <img 
             src={portfolioConfig.hero.avatarUrl || portfolioConfig.hero.githubAvatarUrl} 
             alt="Vijai Venkatesan - Senior AI Engineer"  
-            style={{
-              width: '260px',
-              height: '260px',
-              borderRadius: '50%',
-              objectFit: 'cover',
-              objectPosition: 'center 20%',
-              border: '4px solid var(--glass-border)',
-              boxShadow: 'var(--glass-shadow), 0 0 50px rgba(0, 242, 254, 0.2)',
-              background: 'var(--glass-bg)'
-            }}
+            className="hero-avatar"
             onError={(e) => {
               // Fallback to GitHub avatar if local asset fails to load
               e.target.onerror = null;

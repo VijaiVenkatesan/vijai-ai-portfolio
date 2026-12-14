@@ -18,33 +18,33 @@ const Contact = () => {
           {portfolioConfig.contact.footerMessage}
         </p>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1.5rem' }}>
+        <div className="contact-grid">
           
           <a href={`mailto:${portfolioConfig.contact.email}`} style={{ textDecoration: 'none' }}>
-            <div className="glass-card" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', cursor: 'pointer' }}>
+            <div className="glass-card contact-card">
               <div style={{ color: 'var(--accent-cyan)' }}><Mail size={24}/></div>
-              <span style={{ fontSize: '1.1rem', fontWeight: '500', color: 'var(--text-main)' }}>Email Me</span>
+              <span style={{ fontSize: '1.05rem', fontWeight: '500', color: 'var(--text-main)' }}>Email Me</span>
             </div>
           </a>
 
           <a href={`tel:${portfolioConfig.contact.phone}`} style={{ textDecoration: 'none' }}>
-            <div className="glass-card" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', cursor: 'pointer' }}>
+            <div className="glass-card contact-card">
               <div style={{ color: 'var(--accent-cyan)' }}><MessageSquare size={24}/></div>
-              <span style={{ fontSize: '1.1rem', fontWeight: '500', color: 'var(--text-main)' }}>{portfolioConfig.contact.phoneDisplay}</span>
+              <span style={{ fontSize: '1.05rem', fontWeight: '500', color: 'var(--text-main)' }}>{portfolioConfig.contact.phoneDisplay}</span>
             </div>
           </a>
 
           <a href={portfolioConfig.contact.githubUrl} target="_blank" rel="noreferrer" style={{ textDecoration: 'none' }}>
-            <div className="glass-card" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', cursor: 'pointer' }}>
+            <div className="glass-card contact-card">
               <div style={{ color: 'var(--text-main)' }}><Code2 size={24}/></div>
-              <span style={{ fontSize: '1.1rem', fontWeight: '500', color: 'var(--text-main)' }}>GitHub Profile</span>
+              <span style={{ fontSize: '1.05rem', fontWeight: '500', color: 'var(--text-main)' }}>GitHub Profile</span>
             </div>
           </a>
 
           <a href={portfolioConfig.contact.linkedinUrl} target="_blank" rel="noreferrer" style={{ textDecoration: 'none' }}>
-            <div className="glass-card" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', cursor: 'pointer' }}>
+            <div className="glass-card contact-card">
               <div style={{ color: 'var(--accent-purple)' }}><Briefcase size={24}/></div>
-              <span style={{ fontSize: '1.1rem', fontWeight: '500', color: 'var(--text-main)' }}>LinkedIn Network</span>
+              <span style={{ fontSize: '1.05rem', fontWeight: '500', color: 'var(--text-main)' }}>LinkedIn Network</span>
             </div>
           </a>
 
