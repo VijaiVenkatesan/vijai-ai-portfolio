@@ -50,6 +50,7 @@ export const portfolioConfig = {
         "AutoGen",
         "OpenAI Agents SDK",
         "Model Context Protocol (MCP)",
+        "n8n",
         "LangChain",
         "Agentic RAG",
         "Prompt Engineering",
@@ -195,6 +196,10 @@ export const portfolioConfig = {
   // CERTIFICATIONS & AWARDS & EDUCATION
   // ==========================================
   certifications: [
+    {
+      title: "AI Voice Agents: Automation with Vapi, ElevenLabs, n8n & MCP (Udemy)",
+      url: "https://ude.my/UC-13dd4886-3b43-47a5-8875-453f8e0aadc3"
+    },
     "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents (Udemy)",
     "AI Engineer Agentic Track: The Complete Agent and MCP Course (Udemy)",
     "MCP Masterclass: Complete Guide to MCP in Python (Udemy)",

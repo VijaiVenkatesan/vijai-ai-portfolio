@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Award, GraduationCap, FileBadge } from 'lucide-react';
+import { Award, GraduationCap, FileBadge, ExternalLink } from 'lucide-react';
 import { portfolioConfig } from '../data/portfolioConfig';
 
 const Certifications = () => {
@@ -21,9 +21,36 @@ const Certifications = () => {
             <h3 style={{ fontSize: '1.5rem' }}>Licenses & Certifications</h3>
           </div>
           <ul style={{ display: 'flex', flexDirection: 'column', gap: '1rem', paddingLeft: '1.2rem', color: 'var(--text-muted)' }}>
-            {portfolioConfig.certifications.map((cert, i) => (
-              <li key={i}>{cert}</li>
-            ))}
+            {portfolioConfig.certifications.map((cert, i) => {
+              if (typeof cert === 'string') {
+                return <li key={i}>{cert}</li>;
+              }
+              return (
+                <li key={i} style={{ lineHeight: '1.5' }}>
+                  <span>{cert.title}</span>
+                  {cert.url && (
+                    <a
+                      href={cert.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '4px',
+                        marginLeft: '0.5rem',
+                        color: 'var(--accent-cyan)',
+                        fontSize: '0.82rem',
+                        fontWeight: 500,
+                        whiteSpace: 'nowrap',
+                        verticalAlign: 'baseline'
+                      }}
+                    >
+                      Verify <ExternalLink size={12} />
+                    </a>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </motion.div>
 
