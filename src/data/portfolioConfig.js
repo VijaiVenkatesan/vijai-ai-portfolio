@@ -4,7 +4,7 @@ export const portfolioConfig = {
   // ==========================================
   hero: {
     title: "Building Production-Grade AI Systems That Scale Across Enterprises",
-    subtitle: "Senior AI Engineer with 7+ years of total experience (5+ in AI/ML) shipping production AI across Voice AI, Agentic AI, Generative AI, and Intelligent Document Processing. Currently leading Penny, the Heart & Paw AI voice assistant built on LiveKit and Genesys Cloud CX for a 30-clinic US veterinary chain (~360,000 calls/year) — now live in production.",
+    subtitle: "Senior AI Engineer with 7+ years of total experience (5+ in AI/ML) shipping production AI across Voice AI, Agentic AI, Generative AI, and Intelligent Document Processing. Currently leading Penny, the Heart & Paw AI voice assistant built on LiveKit and Genesys Cloud CX for a 30-clinic US veterinary chain (~360,000 calls/year) — now live in production at 5 clinic locations.",
     avatarUrl: "/vijai_profile.png",
     githubAvatarUrl: "/vijai_profile.png",
   },
@@ -15,7 +15,7 @@ export const portfolioConfig = {
   about: {
     paragraphs: [
       "As a Senior AI Engineer with 7+ years of total experience (5+ years in AI and ML), I specialize in shipping production-grade AI systems for enterprise clients across Voice AI, Agentic AI, Generative AI, and Intelligent Document Processing (IDP). My focus is bridging cutting-edge models with resilient, low-latency production engineering.",
-      "Currently, I lead the end-to-end design and development of Penny, the AI Voice Assistant for Heart and Paw — a 30-clinic US veterinary chain handling ~360,000 inbound calls/year. Built on LiveKit Agents and Genesys Cloud CX (with Deepgram Nova-3 STT, GPT-4.1 mini LLM, Cartesia Sonic 3 TTS, and LiveKit turn detection) integrated with Vetspire EHR, Penny is now live in production at its first clinic location with phased rollout underway.",
+      "Currently, I lead the end-to-end design and development of Penny, the AI Voice Assistant for Heart and Paw — a 30-clinic US veterinary chain handling ~360,000 inbound calls/year. Built on LiveKit Agents and Genesys Cloud CX (with Deepgram Nova-3 STT, GPT-4.1 mini LLM, Cartesia Sonic 3 TTS, and LiveKit turn detection) integrated with Vetspire EHR, Penny is now live in production at 5 clinic locations with phased rollout to the remaining clinics underway.",
       "Previously, I owned end-to-end production delivery of Ingram Micro and BelleTire invoice automation (90% and 93.4% extraction accuracy at 10–11s/page), followed by a structured knowledge transition to the TruCap team. I also build multi-agent systems with LangGraph, CrewAI, AutoGen, and MCP across frontier and open-source models, and am seeking a remote senior role in Agentic AI and Voice AI."
     ]
   },
@@ -136,7 +136,7 @@ export const portfolioConfig = {
       location: "Pondicherry",
       duration: "04/2022 - Present",
       bullets: [
-        "Penny — AI Voice Assistant for Heart & Paw (Live in Production): Leading end-to-end design and development of Penny for a 30-clinic US veterinary chain (~360,000 inbound calls/year). Live in production at the first clinic location handling real customer calls with no major issues raised in week one; phased rollout to additional clinics underway.",
+        "Penny — AI Voice Assistant for Heart & Paw (Live in Production): Leading end-to-end design and development of Penny for a 30-clinic US veterinary chain (~360,000 inbound calls/year). Live in production at 5 clinic locations, handling real customer calls; phased rollout to the remaining clinics continues.",
         "End-to-End Autonomous Call Handling: Automatic caller ID by phone number, personalized greetings, new customer & pet registration, real-time availability checks, wellness & sick-care booking, rescheduling, cancellation, retrieval of customer/pet/appointment details, and general clinic info (services, hours, location).",
         "Natural Conversation & Smart Routing: Engineered human-like conversation with contextual understanding, empathy, natural interruption handling, business-hours & after-hours call handling, and intelligent routing to the front-desk team when human intervention is needed.",
         "LiveKit + Genesys Cloud CX Architecture: Integrated with Genesys Cloud CX and Vetspire; re-platformed from a Google stack (Dialogflow CX and Gemini Live) to LiveKit, with Deepgram Nova-3 (STT), GPT-4.1 mini (LLM), Cartesia Sonic 3 (TTS), and LiveKit turn detection. Evaluated VAPI and ElevenLabs; originally built backend on GCP (Cloud Run webhook, Secret Manager, VPC networking).",
@@ -200,9 +200,18 @@ export const portfolioConfig = {
       title: "AI Voice Agents: Automation with Vapi, ElevenLabs, n8n & MCP (Udemy)",
       url: "https://ude.my/UC-13dd4886-3b43-47a5-8875-453f8e0aadc3"
     },
-    "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents (Udemy)",
-    "AI Engineer Agentic Track: The Complete Agent and MCP Course (Udemy)",
-    "MCP Masterclass: Complete Guide to MCP in Python (Udemy)",
+    {
+      title: "AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents (Udemy)",
+      url: "https://ude.my/UC-e61f0c78-9978-4596-a409-ff4780227fd5"
+    },
+    {
+      title: "AI Engineer Agentic Track: The Complete Agent and MCP Course (Udemy)",
+      url: "https://ude.my/UC-c9fe4416-e664-4b13-8ceb-1b3736df6c8a"
+    },
+    {
+      title: "MCP Masterclass: Complete Guide to MCP in Python (Udemy)",
+      url: "https://ude.my/UC-cf555c4a-56f8-46d8-b7f4-da1c788f4ec5"
+    },
     "Data Science Certification Programme (Panasonic CareerEx & 360DigiTMG)",
     "Machine Learning with Python (IBM & 360DigiTMG)",
     "IBM Data Science and Deep Learning Fundamentals Series",
@@ -256,8 +265,8 @@ export const portfolioConfig = {
       id: "heart-and-paw",
       title: "Penny — Heart & Paw AI Voice Assistant",
       problem: "A 30-clinic US veterinary chain handles ~360,000 inbound calls/year, straining front-desk teams with appointment booking, rescheduling, cancellations, and routine clinic inquiries.",
-      abstract: "Production AI voice assistant built on LiveKit Agents and Genesys Cloud CX, powered by Deepgram Nova-3 (STT), GPT-4.1 mini (LLM), Cartesia Sonic 3 (TTS), and LiveKit turn detection, integrated with Vetspire EHR. Live in production at its first clinic location.",
-      status: "Live in Production (Clinic 1) • ~360K Calls/Yr",
+      abstract: "Production AI voice assistant built on LiveKit Agents and Genesys Cloud CX, powered by Deepgram Nova-3 (STT), GPT-4.1 mini (LLM), Cartesia Sonic 3 (TTS), and LiveKit turn detection, integrated with Vetspire EHR. Live in production at 5 clinic locations.",
+      status: "Live in Production (5 Clinics) • ~360K Calls/Yr",
       stack: [
         "LiveKit Agents",
         "Genesys Cloud CX",
@@ -272,7 +281,7 @@ export const portfolioConfig = {
       github: null,
       live: null,
       readme: `> **Production AI Voice Assistant ("Penny") for Heart and Paw, a 30-clinic US veterinary chain.**
-> Designed for **~360,000 inbound calls/year** and **now live in production** at its first clinic location with zero major issues in week one; phased rollout to additional clinics is underway.
+> Designed for **~360,000 inbound calls/year** and **now live in production at 5 clinic locations**; phased rollout to the remaining clinics continues.
 
 ## 🎙️ Production Voice Architecture
 \`\`\`text
@@ -304,7 +313,7 @@ export const portfolioConfig = {
 *   **End-to-End Call Automation**: Automatic caller identification by phone number, personalized greetings, new customer and pet registration, real-time availability checks, wellness & sick-care booking, rescheduling, cancellation, retrieval of active appointment details, and general clinic FAQs (services, hours, location).
 *   **Natural, Empathetic Conversation**: Contextual understanding and empathy, natural interruption handling via LiveKit turn detection, business-hours vs. after-hours handling, and intelligent routing to the front-desk team when human assistance is required.
 *   **Architecture Evolution & Platform Evaluation**: Re-platformed from a Google stack (Dialogflow CX, Gemini Live, GCP Cloud Run webhook, Secret Manager, VPC networking) to **LiveKit + Genesys Cloud CX** with Deepgram Nova-3, GPT-4.1 mini, and Cartesia Sonic 3 after evaluating VAPI and ElevenLabs.
-*   **Production Rollout**: Successfully deployed to production at the first clinic location, handling live customer calls smoothly as phased rollout expands across all 30 clinics.`
+*   **Production Rollout**: Successfully deployed to production at 5 clinic locations, handling live customer calls smoothly as phased rollout continues across the remaining clinics.`
     },
     {
       id: "medisure",
